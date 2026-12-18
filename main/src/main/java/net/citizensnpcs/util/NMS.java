@@ -774,7 +774,7 @@ public class NMS {
             case 21:
                 if (version[1] < 9) {
                     rev = "v1_21_R5";
-                } else if (version[2] < 11) {
+                } else if (version[1] < 11) {
                     rev = "v1_21_R6";
                 } else {
                     rev = "v1_21_R7";
@@ -782,7 +782,7 @@ public class NMS {
                 break;
             case 26:
             case 27:
-                rev = "v26_" + version[1] + "_R1";
+                rev = "v" + version[0] + "_" + version[1] + "_R1";
                 break;
         }
         Class<?> entity = null;
